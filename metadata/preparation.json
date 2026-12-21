@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "coco_sha256": "cb5c6017925c0bb64dd5ae659dcc4666151e848a3e52cef75b91a0b005ebe3be",
+  "manifest_sha256": "62e2ed6ad69ae3380a5f4031e313a07706a448c31208af73721c1ccc18a98027",
+  "seed": null,
+  "group_by": null,
+  "crop_policy": "xywh; floor top-left; ceil bottom-right; clip; RGB PNG; no EXIF transpose"
+}

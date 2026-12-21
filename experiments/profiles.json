@@ -1,0 +1,289 @@
+{
+  "adapted": {
+    "model": {
+      "name": "convnext_tiny.fb_in1k",
+      "label": "ConvNeXt Tiny",
+      "family": "convnext",
+      "kwargs": {
+        "drop_rate": 0.0,
+        "drop_path_rate": 0.0
+      },
+      "optimizer": "adamw",
+      "weight_decay": 0.01,
+      "partial": [
+        "stages.3",
+        "head.norm"
+      ],
+      "deeper": [
+        "stages.2",
+        "stages.3",
+        "head.norm"
+      ],
+      "key": "convnext_tiny",
+      "image_size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "interpolation": "bicubic",
+      "crop_pct": 0.875,
+      "crop_mode": "center",
+      "head_dropout": 0.4,
+      "freeze_bn": false
+    },
+    "batch_size": 32,
+    "augmentation": "autoaugment_original",
+    "pretrained": true,
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "timm": "1.0.29",
+    "split_counts": {
+      "train": 17095,
+      "validation": 3241,
+      "test": 3334
+    },
+    "loss_version": "mbm_v1",
+    "fathomnet_taxonomies": {
+      "adapted_sha256": "c789ee043a828d4cdd78c1bec58d5684392e07f740bdb0e9ec73ea25afc9c99f",
+      "original_sha256": "897ac723302f9f6a1bd219f93fbec9a5fed8549bf7b0c549dff5d613612405ee"
+    },
+    "name": "fgvc2025_convnext_mbm_adapted_taxonomy_v1",
+    "training": {
+      "learning_rate": 1e-05,
+      "max_epochs": 80,
+      "patience": 8
+    },
+    "num_workers": 2,
+    "experiments": [
+      {
+        "run": "runs/ce_seed42/full",
+        "variant": "ce",
+        "parameter": null,
+        "completed": true,
+        "benchmark": "CE",
+        "expected_hash": "bd51350839a4c59f0bb213c349a93537cd6db3322e486db2ba7212182fb2b6db"
+      },
+      {
+        "run": "runs/hxe_0p1_seed42/full",
+        "variant": "hxe",
+        "parameter": 0.1,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/hxe_0p2_seed42/full",
+        "variant": "hxe",
+        "parameter": 0.2,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/hxe_0p4_seed42/full",
+        "variant": "hxe",
+        "parameter": 0.4,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/hxe_0p5_seed42/full",
+        "variant": "hxe",
+        "parameter": 0.5,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/hxe_0p7_seed42/full",
+        "variant": "hxe",
+        "parameter": 0.7,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/soft_10_seed42/full",
+        "variant": "soft",
+        "parameter": 10,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/soft_15_seed42/full",
+        "variant": "soft",
+        "parameter": 15,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/soft_20_seed42/full",
+        "variant": "soft",
+        "parameter": 20,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/soft_30_seed42/full",
+        "variant": "soft",
+        "parameter": 30,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/soft_3p213_seed42/full",
+        "variant": "soft",
+        "parameter": 3.213,
+        "completed": true,
+        "benchmark": "A20",
+        "expected_hash": "8c4890928b0f5e51e0cef76b27731a6a1acdae8e4639682b179777e24d521f85"
+      },
+      {
+        "run": "runs/soft_4p849_seed42/full",
+        "variant": "soft",
+        "parameter": 4.849,
+        "completed": true,
+        "benchmark": "A50",
+        "expected_hash": "732e91c8d877abe2a05ddab3d1f6190495bf870b06ee65f87c7d4dd3f37b478b"
+      },
+      {
+        "run": "runs/soft_5_seed42/full",
+        "variant": "soft",
+        "parameter": 5,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/soft_5p957_seed42/full",
+        "variant": "soft",
+        "parameter": 5.957,
+        "completed": true,
+        "benchmark": "A70",
+        "expected_hash": "f6b371849fec6e37f5ca83843cbc108dce3f42cd59d2a14fed8228db2e9737c5"
+      },
+      {
+        "run": "runs/soft_8p076_seed42/full",
+        "variant": "soft",
+        "parameter": 8.076,
+        "completed": true,
+        "benchmark": "",
+        "expected_hash": ""
+      }
+    ]
+  },
+  "original": {
+    "model": {
+      "name": "convnext_tiny.fb_in1k",
+      "label": "ConvNeXt Tiny",
+      "family": "convnext",
+      "kwargs": {
+        "drop_rate": 0.0,
+        "drop_path_rate": 0.0
+      },
+      "optimizer": "adamw",
+      "weight_decay": 0.01,
+      "partial": [
+        "stages.3",
+        "head.norm"
+      ],
+      "deeper": [
+        "stages.2",
+        "stages.3",
+        "head.norm"
+      ],
+      "key": "convnext_tiny",
+      "image_size": [
+        224,
+        224
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "interpolation": "bicubic",
+      "crop_pct": 0.875,
+      "crop_mode": "center",
+      "head_dropout": 0.4,
+      "freeze_bn": false
+    },
+    "batch_size": 32,
+    "augmentation": "autoaugment_original",
+    "pretrained": true,
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "timm": "1.0.29",
+    "split_counts": {
+      "train": 17095,
+      "validation": 3241,
+      "test": 3334
+    },
+    "loss_version": "mbm_v1",
+    "fathomnet_taxonomies": {
+      "adapted_sha256": "c789ee043a828d4cdd78c1bec58d5684392e07f740bdb0e9ec73ea25afc9c99f",
+      "original_sha256": "897ac723302f9f6a1bd219f93fbec9a5fed8549bf7b0c549dff5d613612405ee",
+      "training_hierarchy": "original"
+    },
+    "name": "fgvc2025_convnext_mbm_original_taxonomy_v1",
+    "training": {
+      "learning_rate": 1e-05,
+      "max_epochs": 80,
+      "patience": 8
+    },
+    "num_workers": 2,
+    "experiments": [
+      {
+        "run": "runs/hxe_0p2_seed42/full",
+        "variant": "hxe",
+        "parameter": 0.2,
+        "completed": false,
+        "benchmark": "",
+        "expected_hash": ""
+      },
+      {
+        "run": "runs/soft_11p2_seed42/full",
+        "variant": "soft",
+        "parameter": 11.2,
+        "completed": true,
+        "benchmark": "O70",
+        "expected_hash": "b5a7cfb795a6d7ae00a6e028a1d2123a539e94ae89de205d036cce0b36eee571"
+      },
+      {
+        "run": "runs/soft_4p982_seed42/full",
+        "variant": "soft",
+        "parameter": 4.982,
+        "completed": true,
+        "benchmark": "O20",
+        "expected_hash": "5f585582c37044d40fcadecade1f41664d81bd0fd8be95410bb702daab9079d3"
+      },
+      {
+        "run": "runs/soft_8p257_seed42/full",
+        "variant": "soft",
+        "parameter": 8.257,
+        "completed": true,
+        "benchmark": "O50",
+        "expected_hash": "34800bafb8eea7c7407820c24ec5d6fde9b244d492085d968779966aa41db6bc"
+      }
+    ]
+  }
+}

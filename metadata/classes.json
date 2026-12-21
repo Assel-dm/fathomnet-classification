@@ -1,0 +1,476 @@
+[
+  {
+    "class_id": 0,
+    "source_category_id": 1,
+    "name": "Abyssocucumis abyssorum",
+    "directory": "000_Abyssocucumis_abyssorum"
+  },
+  {
+    "class_id": 1,
+    "source_category_id": 2,
+    "name": "Acanthascinae",
+    "directory": "001_Acanthascinae"
+  },
+  {
+    "class_id": 2,
+    "source_category_id": 3,
+    "name": "Acanthoptilum",
+    "directory": "002_Acanthoptilum"
+  },
+  {
+    "class_id": 3,
+    "source_category_id": 4,
+    "name": "Actinernus",
+    "directory": "003_Actinernus"
+  },
+  {
+    "class_id": 4,
+    "source_category_id": 5,
+    "name": "Actiniaria",
+    "directory": "004_Actiniaria"
+  },
+  {
+    "class_id": 5,
+    "source_category_id": 6,
+    "name": "Actinopterygii",
+    "directory": "005_Actinopterygii"
+  },
+  {
+    "class_id": 6,
+    "source_category_id": 7,
+    "name": "Amphipoda",
+    "directory": "006_Amphipoda"
+  },
+  {
+    "class_id": 7,
+    "source_category_id": 8,
+    "name": "Apostichopus leukothele",
+    "directory": "007_Apostichopus_leukothele"
+  },
+  {
+    "class_id": 8,
+    "source_category_id": 9,
+    "name": "Asbestopluma",
+    "directory": "008_Asbestopluma"
+  },
+  {
+    "class_id": 9,
+    "source_category_id": 10,
+    "name": "Asbestopluma monticola",
+    "directory": "009_Asbestopluma_monticola"
+  },
+  {
+    "class_id": 10,
+    "source_category_id": 11,
+    "name": "Asteroidea",
+    "directory": "010_Asteroidea"
+  },
+  {
+    "class_id": 11,
+    "source_category_id": 12,
+    "name": "Benthocodon pedunculata",
+    "directory": "011_Benthocodon_pedunculata"
+  },
+  {
+    "class_id": 12,
+    "source_category_id": 13,
+    "name": "Brisingida",
+    "directory": "012_Brisingida"
+  },
+  {
+    "class_id": 13,
+    "source_category_id": 14,
+    "name": "Caridea",
+    "directory": "013_Caridea"
+  },
+  {
+    "class_id": 14,
+    "source_category_id": 15,
+    "name": "Ceriantharia",
+    "directory": "014_Ceriantharia"
+  },
+  {
+    "class_id": 15,
+    "source_category_id": 16,
+    "name": "Chionoecetes tanneri",
+    "directory": "015_Chionoecetes_tanneri"
+  },
+  {
+    "class_id": 16,
+    "source_category_id": 17,
+    "name": "Chorilia longipes",
+    "directory": "016_Chorilia_longipes"
+  },
+  {
+    "class_id": 17,
+    "source_category_id": 18,
+    "name": "Corallimorphus pilatus",
+    "directory": "017_Corallimorphus_pilatus"
+  },
+  {
+    "class_id": 18,
+    "source_category_id": 19,
+    "name": "Crinoidea",
+    "directory": "018_Crinoidea"
+  },
+  {
+    "class_id": 19,
+    "source_category_id": 20,
+    "name": "Delectopecten",
+    "directory": "019_Delectopecten"
+  },
+  {
+    "class_id": 20,
+    "source_category_id": 21,
+    "name": "Elpidia",
+    "directory": "020_Elpidia"
+  },
+  {
+    "class_id": 21,
+    "source_category_id": 22,
+    "name": "Farrea",
+    "directory": "021_Farrea"
+  },
+  {
+    "class_id": 22,
+    "source_category_id": 23,
+    "name": "Florometra serratissima",
+    "directory": "022_Florometra_serratissima"
+  },
+  {
+    "class_id": 23,
+    "source_category_id": 24,
+    "name": "Funiculina",
+    "directory": "023_Funiculina"
+  },
+  {
+    "class_id": 24,
+    "source_category_id": 25,
+    "name": "Gastropoda",
+    "directory": "024_Gastropoda"
+  },
+  {
+    "class_id": 25,
+    "source_category_id": 26,
+    "name": "Gersemia juliepackardae",
+    "directory": "025_Gersemia_juliepackardae"
+  },
+  {
+    "class_id": 26,
+    "source_category_id": 27,
+    "name": "Heterocarpus",
+    "directory": "026_Heterocarpus"
+  },
+  {
+    "class_id": 27,
+    "source_category_id": 28,
+    "name": "Heterochone calyx",
+    "directory": "027_Heterochone_calyx"
+  },
+  {
+    "class_id": 28,
+    "source_category_id": 29,
+    "name": "Heteropolypus ritteri",
+    "directory": "028_Heteropolypus_ritteri"
+  },
+  {
+    "class_id": 29,
+    "source_category_id": 30,
+    "name": "Hexactinellida",
+    "directory": "029_Hexactinellida"
+  },
+  {
+    "class_id": 30,
+    "source_category_id": 31,
+    "name": "Hippasteria",
+    "directory": "030_Hippasteria"
+  },
+  {
+    "class_id": 31,
+    "source_category_id": 32,
+    "name": "Holothuroidea",
+    "directory": "031_Holothuroidea"
+  },
+  {
+    "class_id": 32,
+    "source_category_id": 33,
+    "name": "Hormathiidae",
+    "directory": "032_Hormathiidae"
+  },
+  {
+    "class_id": 33,
+    "source_category_id": 34,
+    "name": "Isidella tentaculum",
+    "directory": "033_Isidella_tentaculum"
+  },
+  {
+    "class_id": 34,
+    "source_category_id": 35,
+    "name": "Isididae",
+    "directory": "034_Isididae"
+  },
+  {
+    "class_id": 35,
+    "source_category_id": 36,
+    "name": "Isosicyonis",
+    "directory": "035_Isosicyonis"
+  },
+  {
+    "class_id": 36,
+    "source_category_id": 37,
+    "name": "Keratoisis",
+    "directory": "036_Keratoisis"
+  },
+  {
+    "class_id": 37,
+    "source_category_id": 38,
+    "name": "Liponema brevicorne",
+    "directory": "037_Liponema_brevicorne"
+  },
+  {
+    "class_id": 38,
+    "source_category_id": 39,
+    "name": "Lithodidae",
+    "directory": "038_Lithodidae"
+  },
+  {
+    "class_id": 39,
+    "source_category_id": 40,
+    "name": "Mediaster aequalis",
+    "directory": "039_Mediaster_aequalis"
+  },
+  {
+    "class_id": 40,
+    "source_category_id": 41,
+    "name": "Merluccius productus",
+    "directory": "040_Merluccius_productus"
+  },
+  {
+    "class_id": 41,
+    "source_category_id": 42,
+    "name": "Metridium farcimen",
+    "directory": "041_Metridium_farcimen"
+  },
+  {
+    "class_id": 42,
+    "source_category_id": 43,
+    "name": "Microstomus pacificus",
+    "directory": "042_Microstomus_pacificus"
+  },
+  {
+    "class_id": 43,
+    "source_category_id": 44,
+    "name": "Munidopsis",
+    "directory": "043_Munidopsis"
+  },
+  {
+    "class_id": 44,
+    "source_category_id": 45,
+    "name": "Munnopsidae",
+    "directory": "044_Munnopsidae"
+  },
+  {
+    "class_id": 45,
+    "source_category_id": 46,
+    "name": "Mycale",
+    "directory": "045_Mycale"
+  },
+  {
+    "class_id": 46,
+    "source_category_id": 47,
+    "name": "Octopus rubescens",
+    "directory": "046_Octopus_rubescens"
+  },
+  {
+    "class_id": 47,
+    "source_category_id": 48,
+    "name": "Ophiacanthidae",
+    "directory": "047_Ophiacanthidae"
+  },
+  {
+    "class_id": 48,
+    "source_category_id": 49,
+    "name": "Ophiuroidea",
+    "directory": "048_Ophiuroidea"
+  },
+  {
+    "class_id": 49,
+    "source_category_id": 50,
+    "name": "Paelopatides confundens",
+    "directory": "049_Paelopatides_confundens"
+  },
+  {
+    "class_id": 50,
+    "source_category_id": 51,
+    "name": "Pandalus amplus",
+    "directory": "050_Pandalus_amplus"
+  },
+  {
+    "class_id": 51,
+    "source_category_id": 52,
+    "name": "Pandalus platyceros",
+    "directory": "051_Pandalus_platyceros"
+  },
+  {
+    "class_id": 52,
+    "source_category_id": 53,
+    "name": "Pannychia moseleyi",
+    "directory": "052_Pannychia_moseleyi"
+  },
+  {
+    "class_id": 53,
+    "source_category_id": 54,
+    "name": "Paragorgia",
+    "directory": "053_Paragorgia"
+  },
+  {
+    "class_id": 54,
+    "source_category_id": 55,
+    "name": "Paragorgia arborea",
+    "directory": "054_Paragorgia_arborea"
+  },
+  {
+    "class_id": 55,
+    "source_category_id": 56,
+    "name": "Paralomis multispina",
+    "directory": "055_Paralomis_multispina"
+  },
+  {
+    "class_id": 56,
+    "source_category_id": 57,
+    "name": "Parastenella",
+    "directory": "056_Parastenella"
+  },
+  {
+    "class_id": 57,
+    "source_category_id": 58,
+    "name": "Peniagone",
+    "directory": "057_Peniagone"
+  },
+  {
+    "class_id": 58,
+    "source_category_id": 59,
+    "name": "Pennatula phosphorea",
+    "directory": "058_Pennatula_phosphorea"
+  },
+  {
+    "class_id": 59,
+    "source_category_id": 60,
+    "name": "Porifera",
+    "directory": "059_Porifera"
+  },
+  {
+    "class_id": 60,
+    "source_category_id": 61,
+    "name": "Psathyrometra fragilis",
+    "directory": "060_Psathyrometra_fragilis"
+  },
+  {
+    "class_id": 61,
+    "source_category_id": 62,
+    "name": "Psolus squamatus",
+    "directory": "061_Psolus_squamatus"
+  },
+  {
+    "class_id": 62,
+    "source_category_id": 63,
+    "name": "Ptychogastria polaris",
+    "directory": "062_Ptychogastria_polaris"
+  },
+  {
+    "class_id": 63,
+    "source_category_id": 64,
+    "name": "Pyrosoma atlanticum",
+    "directory": "063_Pyrosoma_atlanticum"
+  },
+  {
+    "class_id": 64,
+    "source_category_id": 65,
+    "name": "Rathbunaster californicus",
+    "directory": "064_Rathbunaster_californicus"
+  },
+  {
+    "class_id": 65,
+    "source_category_id": 66,
+    "name": "Scleractinia",
+    "directory": "065_Scleractinia"
+  },
+  {
+    "class_id": 66,
+    "source_category_id": 67,
+    "name": "Scotoplanes",
+    "directory": "066_Scotoplanes"
+  },
+  {
+    "class_id": 67,
+    "source_category_id": 68,
+    "name": "Scotoplanes globosa",
+    "directory": "067_Scotoplanes_globosa"
+  },
+  {
+    "class_id": 68,
+    "source_category_id": 69,
+    "name": "Sebastes",
+    "directory": "068_Sebastes"
+  },
+  {
+    "class_id": 69,
+    "source_category_id": 70,
+    "name": "Sebastes diploproa",
+    "directory": "069_Sebastes_diploproa"
+  },
+  {
+    "class_id": 70,
+    "source_category_id": 71,
+    "name": "Sebastolobus",
+    "directory": "070_Sebastolobus"
+  },
+  {
+    "class_id": 71,
+    "source_category_id": 72,
+    "name": "Serpulidae",
+    "directory": "071_Serpulidae"
+  },
+  {
+    "class_id": 72,
+    "source_category_id": 73,
+    "name": "Staurocalyptus",
+    "directory": "072_Staurocalyptus"
+  },
+  {
+    "class_id": 73,
+    "source_category_id": 74,
+    "name": "Strongylocentrotus fragilis",
+    "directory": "073_Strongylocentrotus_fragilis"
+  },
+  {
+    "class_id": 74,
+    "source_category_id": 75,
+    "name": "Terebellidae",
+    "directory": "074_Terebellidae"
+  },
+  {
+    "class_id": 75,
+    "source_category_id": 76,
+    "name": "Tunicata",
+    "directory": "075_Tunicata"
+  },
+  {
+    "class_id": 76,
+    "source_category_id": 77,
+    "name": "Umbellula",
+    "directory": "076_Umbellula"
+  },
+  {
+    "class_id": 77,
+    "source_category_id": 78,
+    "name": "Vesicomyidae",
+    "directory": "077_Vesicomyidae"
+  },
+  {
+    "class_id": 78,
+    "source_category_id": 79,
+    "name": "Zoantharia",
+    "directory": "078_Zoantharia"
+  }
+]

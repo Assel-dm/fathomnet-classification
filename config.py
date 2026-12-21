@@ -1,77 +1,59 @@
+"""Portable FGVC 2025 campaign profiles from the archived run metadata."""
+import json
+import os
 from pathlib import Path
 
-# File on the remote machine
-DATASET = "inat21" #small_collemboles or inaturalist19_h
-DATASET_ROOT = Path.home() / "datasets" / "inat21_subset_mini" / "Mammalia"
-OUTPUT_ROOT = Path.home() / "results"  # to adapt
-INAT_HIERARCHY_FILE = DATASET_ROOT / "metadata" / "inaturalist19_isa.txt" #Used hierarchy
-INAT_CATEGORIES_FILE = Path.home() / "datasets" / "inaturalist-19" / "categories.json"
-EXPERIMENT_NAME = "inat21_mammalia_mini_convnext_mbm_v1"
-
-INAT21_RANKS = ["order", "family", "genus", "species"]
-INAT21_CHECK_FILES = True
-
-# One backbone and one augmentation by campaign
-MODEL_KEY = "convnext_tiny"  # resnet50, convnext_tiny, dinov2_base, dinov3_base
-PRETRAINED = True
-IMAGE_SIZE = None          # None = standard timm weights
-HEAD_DROPOUT = 0.4
-FREEZE_BATCH_NORM = False
-AUGMENTATION = "autoaugment_original"  # standard or autoaugment_original
-
-
+ROOT = Path(__file__).resolve().parent
+PROFILES = json.loads((ROOT / "experiments" / "profiles.json").read_text(encoding="utf-8"))
+FATHOMNET_TRAINING_HIERARCHY = os.getenv("FGVC_TREE", "adapted")
+if FATHOMNET_TRAINING_HIERARCHY not in PROFILES:
+    raise ValueError("FGVC_TREE must be adapted or original")
+p = PROFILES[FATHOMNET_TRAINING_HIERARCHY]
+DATASET = "fathomnet"
+DATASET_ROOT = Path(os.getenv("FGVC_DATASET_ROOT") or Path.home() / "datasets" / "fathomnet" / "classification_fgvc2025_v1").expanduser()
+OUTPUT_ROOT = Path(os.getenv("FGVC_OUTPUT_ROOT") or Path.home() / "results" / "fgvc_replay").expanduser()
+FATHOMNET_TAXONOMY_ORIGINAL = ROOT / "metadata" / "taxonomy_fathomnet2025.json"
+FATHOMNET_TAXONOMY_ADAPTED = ROOT / "metadata" / "new_taxonomy_fathomnet2025_classification.json"
+EXPERIMENT_NAME = p["name"]
+MODEL_KEY = p["model"]["key"]
+PRETRAINED = p["pretrained"]
+IMAGE_SIZE = p["model"]["image_size"][0]
+HEAD_DROPOUT = p["model"]["head_dropout"]
+FREEZE_BATCH_NORM = p["model"]["freeze_bn"]
+AUGMENTATION = p["augmentation"]
 METHOD = "mbm"
 HXE_NORMALIZE_WEIGHTS = False
-EXPERIMENTS_MBM = [
-    ("ce", None),          # Baseline
-    #("soft", 5),           # Soft Labels : beta
-    #("soft", 10),
-    ("soft", 15),
-    ("soft", 20),
-    ("soft", 30),
-    #("hxe", 0.1),          # HXE : alpha
-    ("hxe", 0.2),  
-    ("hxe", 0.4),  
-    ("hxe", 0.5),  
-    #("hxe", 0.7),  
-]
-
-EXPERIMENTS_HAF = [
-    #("ce", None),          # Baseline 
-    ("haf", None),         # CE fine + SHC + margin + GC
-    ("haf_ce", None),    # CE only
-    ("haf_shc", None),   # CE + SHC
-    ("haf_shc_gc", None), # CE + SHC + GC
-    ("haf_shc_margin", None),  # CE + SHC + margin
-]
-
-EXPERIMENTS = EXPERIMENTS_MBM
-
-HAF_MARGIN = 3.0           # Authors' value; above ln(2), so the hinge stays active
-HAF_MARGIN_MODE = "official"  # official: two KL hinges; paper: one JSD hinge
-HAF_MAX_PAIRS = 256        # Maximum valid pairs per batch and coarse rank
-HAF_MARGIN_RANKS = None    # iNat: phylum to genus; Small-Collemboles: all coarse ranks
-HAF_MONITOR = "val_loss"     # Early stopping: val_ce or val_loss
-
-SEEDS = [42]               # multiseed : [42, 43, 44, 45, 46]
-STAGES = ["full"]        # ["frozen", "partial", "deeper"]
-
-# Training parameters
-DEVICE = "auto"            
-BATCH_SIZE = 32
-NUM_WORKERS = 2            
-STAGE_SETTINGS = {
-    "full": {"learning_rate": 1e-5, "max_epochs": 80, "patience": 8},
-}
-#    "frozen":  {"learning_rate": 3e-4, "max_epochs": 50, "patience": 8},
-#    "partial": {"learning_rate": 1e-5, "max_epochs": 30, "patience": 6},
-#    "deeper":  {"learning_rate": 1e-5, "max_epochs": 30, "patience": 6},
-
-# Switchs
-RUN_TRAINING = True
+SEEDS = [42]
+STAGES = ["full"]
+DEVICE = os.getenv("FGVC_DEVICE", "auto")
+BATCH_SIZE = p["batch_size"]
+NUM_WORKERS = int(os.getenv("FGVC_WORKERS", p["num_workers"]))
+STAGE_SETTINGS = {"full": p["training"]}
+# Exclude incomplete runs by default. Allow an exact directory name for a replay.
+selection = os.getenv("FGVC_RUN", "complete")
+chosen = [r for r in p["experiments"] if (
+    (selection == "complete" and r["completed"]) or
+    (selection == "benchmark" and r["benchmark"]) or
+    selection == r["run"].split("/")[1]
+)]
+if not chosen:
+    raise ValueError("Unknown FGVC_RUN for this tree. Choose complete, benchmark, or an exact run name.")
+EXPERIMENTS = [(r["variant"], r["parameter"]) for r in chosen]
+MODE = os.getenv("FGVC_MODE", "train")
+if MODE not in ("train", "evaluate", "plots"):
+    raise ValueError("FGVC_MODE must be train, evaluate or plots")
+RUN_TRAINING = MODE == "train"
 RESUME_TRAINING = True
-EVALUATE_VALIDATION = True
-EVALUATE_TEST = False       
-SAVE_PROBABILITIES = False 
-MAKE_PLOTS = True
-PREVIEW_AUGMENTATIONS = True
+EVALUATE_VALIDATION = MODE != "plots"
+EVALUATE_TEST = False
+SAVE_PROBABILITIES = False
+MAKE_PLOTS = MODE != "evaluate"
+PREVIEW_AUGMENTATIONS = MODE == "train"
+
+if __name__ == "__main__":
+    print("Campaign", EXPERIMENT_NAME)
+    print("Dataset", DATASET_ROOT)
+    print("Output", OUTPUT_ROOT / EXPERIMENT_NAME)
+    print("Mode", MODE)
+    for record in chosen:
+        print(record["run"], record["benchmark"] or "-", "complete" if record["completed"] else "incomplete")

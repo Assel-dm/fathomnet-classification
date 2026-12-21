@@ -7,7 +7,7 @@ import torch
 import config as cfg
 from common.data import build_loaders
 from common.models import SpeciesClassifier, resolve_model_settings
-from datasets.inat21 import load_inat21, show_summary
+from datasets.inaturalist21 import load_inat21, show_summary
 from methods.mbm import build_loss
 
 
